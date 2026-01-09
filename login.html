@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>  
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Store | Login</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/login_css.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/responsive.css" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .login-section {
+      display: flex;
+      min-height: 80vh;
+      background: #f8f9fa;
+    }
+
+    .login-section .left-side {
+      flex: 1;
+      background: url('assets/images/login-banner.jpg') no-repeat center center;
+      background-size: cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      font-size: 2rem;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .login-section .right-side {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: white;
+      padding: 40px;
+      box-shadow: -10px 0 30px rgba(0,0,0,0.1);
+    }
+
+    .login-container {
+      width: 100%;
+      max-width: 400px;
+    }
+
+    .login-container h2 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .login-form .form-group {
+      margin-bottom: 15px;
+    }
+
+    .login-form label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: 500;
+    }
+
+    .login-form input {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .btn-primary {
+      width: 100%;
+      padding: 12px;
+      background: #007bff;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .btn-primary:hover {
+      background: #0056b3;
+    }
+
+    .login-links {
+      text-align: center;
+      margin-top: 15px;
+    }
+
+    .login-links a {
+      display: block;
+      margin-top: 8px;
+      color: #007bff;
+      text-decoration: none;
+    }
+
+    .login-links a:hover {
+      text-decoration: underline;
+    }
+
+    /* Responsive for Mobile */
+    @media (max-width: 768px) {
+      .login-section {
+        flex-direction: column;
+      }
+
+      .login-section .left-side {
+        min-height: 200px;
+        font-size: 1.5rem;
+      }
+
+      .login-section .right-side {
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-container">
+      <h1 class="logo">MyStore</h1>
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-icons">
+        <input type="text" placeholder="Search..." />
+        <a href="#"><img src="assets/images/wishlist.png" alt="Wishlist" /></a>
+        <a href="#"><img src="assets/images/cart.png" alt="Cart" /> <span class="cart-count">0</span></a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Login Section -->
+  <section class="login-section">
+    <div class="left-side">
+      Welcome to MyStore! <br> Shop. Save. Smile.
+    </div>
+    <div class="right-side">
+      <div class="login-container">
+        <h2>Login to Your Account</h2>
+        <form action="#" method="POST" class="login-form">
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required />
+          </div>
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="Enter your password" required />
+          </div>
+          <button type="submit" class="btn-primary">Login</button>
+        </form>
+
+        <div class="login-links">
+          <a href="register.html">Don't have an account? Sign up</a>
+          <a href="#">Forgot your password?</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-container">
+      <div class="footer-col">
+        <h4>About</h4>
+        <p>We sell amazing products at affordable prices.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#"><img src="assets/images/facebook.png" alt="Facebook" /></a>
+          <a href="#"><img src="assets/images/instagram.png" alt="Instagram" /></a>
+          <a href="#"><img src="assets/images/twitter.png" alt="Twitter" /></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

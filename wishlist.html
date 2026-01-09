@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Store | Wishlist</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/responsive.css" />
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f7f7f7;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #222;
+      padding: 15px 0;
+    }
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .logo {
+      color: #fff;
+      margin: 0;
+    }
+    .nav-menu {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+      margin: 0;
+      padding: 0;
+    }
+    .nav-menu li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+    .nav-menu li a:hover {
+      color: #ff4d4d;
+    }
+    .nav-icons input {
+      padding: 7px 15px;
+      border: none;
+      border-radius: 20px;
+      margin-right: 15px;
+    }
+    .wishlist-section {
+      padding: 50px 0;
+      text-align: center;
+      background: #fff;
+    }
+    .wishlist-section h2 {
+      margin-bottom: 30px;
+      font-size: 2rem;
+      color: #333;
+    }
+    .wishlist-items {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+    .wishlist-item {
+      background: #fff;
+      border: 1px solid #eee;
+      border-radius: 10px;
+      overflow: hidden;
+      width: 260px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease;
+    }
+    .wishlist-item:hover {
+      transform: translateY(-5px);
+    }
+    .wishlist-item img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .wishlist-item-info {
+      padding: 15px;
+      text-align: left;
+    }
+    .wishlist-item-info h4 {
+      margin: 0 0 10px;
+      font-size: 1.1rem;
+      color: #333;
+    }
+    .wishlist-item-info a {
+      text-decoration: none;
+      color: #333;
+    }
+    .wishlist-item-info a:hover {
+      color: #ff4d4d;
+    }
+    .wishlist-item-price {
+      color: #ff4d4d;
+      font-weight: bold;
+    }
+    .remove-btn {
+      background: #ff4d4d;
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      margin: 15px auto;
+      cursor: pointer;
+      border-radius: 5px;
+      display: block;
+      transition: 0.3s;
+    }
+    .remove-btn:hover {
+      background: #e60000;
+    }
+    .empty-message {
+      display: none;
+      margin-top: 20px;
+      color: #888;
+    }
+    footer {
+      background: #222;
+      color: #ddd;
+      padding: 40px 0;
+    }
+    .footer-container {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    .footer-col h4 {
+      color: #fff;
+      margin-bottom: 15px;
+    }
+    .footer-col ul {
+      list-style: none;
+      padding: 0;
+    }
+    .footer-col ul li a {
+      text-decoration: none;
+      color: #bbb;
+      transition: 0.3s;
+    }
+    .footer-col ul li a:hover {
+      color: #ff4d4d;
+    }
+    .social-icons a img {
+      width: 30px;
+      margin-right: 10px;
+      transition: transform 0.3s ease;
+    }
+    .social-icons a img:hover {
+      transform: scale(1.2);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-container">
+      <h1 class="logo">MyStore</h1>
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-icons">
+        <input type="text" placeholder="Search..." />
+        <a href="#"><img src="assets/images/wishlist.png" alt="Wishlist" /></a>
+        <a href="#"><img src="assets/images/cart.png" alt="Cart" /> <span class="cart-count">0</span></a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Wishlist Section -->
+  <section class="wishlist-section">
+    <div class="container">
+      <h2>Your Wishlist</h2>
+      <div class="wishlist-items">
+        <div class="wishlist-item">
+          <img src="assets/images/product-1.jpg" alt="Product 1" />
+          <div class="wishlist-item-info">
+            <h4><a href="product-details.html">Product 1</a></h4>
+            <p class="wishlist-item-price">$49.99</p>
+          </div>
+          <button class="remove-btn">Remove</button>
+        </div>
+        <div class="wishlist-item">
+          <img src="assets/images/product-2.jpg" alt="Product 2" />
+          <div class="wishlist-item-info">
+            <h4><a href="product-details.html">Product 2</a></h4>
+            <p class="wishlist-item-price">$29.99</p>
+          </div>
+          <button class="remove-btn">Remove</button>
+        </div>
+        <!-- Add more wishlist items as needed -->
+      </div>
+      <div class="empty-message">Your wishlist is empty.</div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-container">
+      <div class="footer-col">
+        <h4>About</h4>
+        <p>We sell amazing products at affordable prices.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#"><img src="assets/images/facebook.png" alt="Facebook" /></a>
+          <a href="#"><img src="assets/images/instagram.png" alt="Instagram" /></a>
+          <a href="#"><img src="assets/images/twitter.png" alt="Twitter" /></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
